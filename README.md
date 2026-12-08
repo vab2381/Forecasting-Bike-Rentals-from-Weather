@@ -40,4 +40,4 @@ Overall test error is a starting point for planning. Resource allocation is part
 
 ## Project materials
 
-- [Analysis notebook](bike_rental_demand_weather_EN.ipynb)
+- [English notebook overview](bike_rental_demand_weather_EN.ipynb)
