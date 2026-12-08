@@ -1,6 +1,6 @@
 # Weather-Driven Bike Rental Demand
 
-[Русская версия](README_RU.md) · [**Open notebook**](bike_rental_demand_weather_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](bike_rental_demand_weather_RU.ipynb) · [English notebook overview](bike_rental_demand_weather_EN.ipynb)
 
 ## Business objective
 

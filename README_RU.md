@@ -1,6 +1,6 @@
 # Прогноз проката велосипедов с учётом погоды
 
-[English version](README.md) · [**Открыть тетрадку**](bike_rental_demand_weather_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ**](bike_rental_demand_weather_RU.ipynb)
 
 ## Исходная задача
 
